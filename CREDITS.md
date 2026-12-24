@@ -1,29 +1,5 @@
 # Credits
 
-Ace of Clubs is built on [OpenMix](https://github.com/blackmagic42/openmix), under this licence:
-
-> MIT License
->
-> Copyright (c) 2026 blackmagic42 (OpenMix)
->
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
->
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
->
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
-
 ## Pioneer CDJ 3000 Pioneer DJM A9
 
 [Original model by MaxTht](https://sketchfab.com/3d-models/pioneer-cdj-3000-pioneer-djm-a9-de807aa8a5e146bb866b95b58d0c531b), distributed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -65,10 +41,38 @@ These files in `models/` are distributed under [Creative Commons Attribution 4.0
 - `drink-mobster.glb`, `drink-mango.glb`: [Black Monster Energy Drink](https://sketchfab.com/3d-models/black-monster-energy-drink-e542f90ba187428bb4f309a7345166ab) by [ForevereQ](https://sketchfab.com/ForevereQ), with labels of our own
 - `drink-bull.glb`: [RED BULL ENERGY DRINK CAN](https://sketchfab.com/3d-models/red-bull-energy-drink-can-2a29aa47ffd74b6395d07cd270db4735) by [martin_dalm](https://sketchfab.com/martin_dalm), with a label of our own
 
+`headphones-pioneer.glb`, `recorder.glb`, `rmx.glb` and `laptop.glb`: author unidentified for now, to be confirmed.
+
 ## React Bits
 
 The profile's lanyard and the backgrounds (`src/js/react-bits/`) are from [React Bits](https://reactbits.dev) by David Haz, under MIT with the Commons Clause: fine inside an application, not to be sold or passed on by themselves. 
 
 ## Flags
 
-The countries' flags (`src/assets/ui/flags/`) are from [country-flag-icons](https://gitlab.com/catamphetamine/country-flag-icons) 1.6.20, MIT. 
+The countries' flags (`src/assets/ui/flags/`) are from [country-flag-icons](https://gitlab.com/catamphetamine/country-flag-icons) 1.6.20, MIT.
+
+## The code
+
+Parts of the code began as an open source program under this licence, which asks for this notice to stay with every copy:
+
+> MIT License
+>
+> Copyright (c) 2026 blackmagic42 (OpenMix)
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy
+> of this software and associated documentation files (the "Software"), to deal
+> in the Software without restriction, including without limitation the rights
+> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is
+> furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all
+> copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+> SOFTWARE.
